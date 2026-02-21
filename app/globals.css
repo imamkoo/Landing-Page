@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0a0a0a;
+  color: #f5f5f5;
+}
+
+::selection {
+  background: #bfff00;
+  color: #0a0a0a;
+}
+
+.section-border {
+  border-color: #333333;
+}
+
+.text-muted {
+  color: #a3a3a3;
+}
+
+.mask-word {
+  overflow: hidden;
+  display: inline-flex;
+}
+
+.mask-word span {
+  display: inline-block;
+  transform: translateY(120%);
+}
